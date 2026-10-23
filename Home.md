@@ -1,4 +1,4 @@
-# AHKv2-HGE-scripts usage guide
+# Welcome to the AHKv2‐HGE‐scripts usage guide
 
 > [!Tip]
 > The purpose of this script is to become a working framework to streamline your daily repetitive tasks. 
