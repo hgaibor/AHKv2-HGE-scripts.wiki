@@ -1,6 +1,7 @@
 # AHKv2-HGE-scripts usage guide
 
-The purpose of this script is to become a working framework to streamline your daily repetitive tasks. 
+> [!Tip]
+> The purpose of this script is to become a working framework to streamline your daily repetitive tasks. 
 
 **Q: How to know if this script is for me?**
 Good point! Now check the following questions:
